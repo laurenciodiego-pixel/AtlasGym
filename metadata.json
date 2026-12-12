@@ -1,0 +1,6 @@
+{
+  "name": "AtlasGym",
+  "description": "Guía completa de ejercicios de gimnasio para todo el cuerpo con animaciones biomecánicas detalladas y temporizador de entrenamiento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

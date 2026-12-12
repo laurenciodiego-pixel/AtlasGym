@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">AtlasGym</string>
+    <string name="nav_explore">Ejercicios</string>
+    <string name="nav_bodymap">Mapa</string>
+    <string name="nav_routines">Rutinas</string>
+    <string name="nav_timer">Temporizador</string>
+    <string name="search_hint">Buscar ejercicio, músculo o equipo…</string>
+    <string name="cd_back">Volver</string>
+    <string name="cd_favorite">Alternar favorito</string>
+    <string name="cd_play_pause">Reproducir o pausar</string>
+    <string name="cd_reset">Reiniciar temporizador</string>
+    <string name="cd_skip">Siguiente fase</string>
+    <string name="cd_hero_banner">Interior de gimnasio moderno con pesas y barras</string>
+    <string name="cd_routines_banner">Arte abstracto deportivo</string>
+</resources>
